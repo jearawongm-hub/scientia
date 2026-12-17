@@ -24,7 +24,7 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Verify and unpack the public build
         run: |
-          echo 'bf01d8a309fa188599d9f6e9dd0aeeafae86b51e66da66a7b5aa0e90fd7205b5  scientia-pages-local-only.zip' | sha256sum --check
+          echo 'e8460b587001b37781040f6a616921c7b326748d50bd424e1360a46dfb4316b0  scientia-pages-local-only.zip' | sha256sum --check
           unzip -q scientia-pages-local-only.zip -d public-site
           test -f public-site/index.html
           test -z "$(find public-site -type f -iname '*.pdf' -print -quit)"
